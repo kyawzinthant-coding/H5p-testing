@@ -8,13 +8,9 @@
     "types": ["vite/client"],
     "skipLibCheck": true,
 
-    "compilerOptions": {
-      // ...
-      "baseUrl": ".",
-      "paths": {
-        "@/*": ["./src/*"]
-      }
-      // ...
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
     },
 
     /* Bundler mode */
